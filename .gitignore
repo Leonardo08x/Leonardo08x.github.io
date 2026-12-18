@@ -1,0 +1,22 @@
+# Sensitive source material and private reports
+portifilo links/
+**/curriculo/
+**/repositorios readmes/
+**/*relatorio*privado*.pdf
+**/*relatorio*interno*.pdf
+**/*relatorio*confidencial*.pdf
+
+# Local and generated files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
